@@ -1,0 +1,4 @@
+/* Overview page only */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2rem}
+.course-card{display:block;text-decoration:none;color:inherit}
+.cta{text-decoration:none;display:inline-flex;align-items:center}

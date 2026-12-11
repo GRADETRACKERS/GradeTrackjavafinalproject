@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GradeTrack</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#111c3a">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="src/styles/base.css">
+<link rel="stylesheet" href="src/pages/Overview/Overview.css">
+<link rel="stylesheet" href="src/pages/AddCourse/AddCourse.css">
+<link rel="stylesheet" href="src/pages/TargetGrade/TargetGrade.css">
+<link rel="stylesheet" href="src/pages/GPA/GPA.css">
+</head>
+<body data-page="overview">
+<header class="top" id="top"></header>
+<main id="app" class="wrap"></main>
+<!-- shared code (state, api, header, toast) -->
+<script src="src/core/localEngine.js"></script>
+<script src="src/core/gt.js"></script>
+<script src="src/core/ui.js"></script>
+<!-- one folder and file set per page -->
+<script src="src/pages/Overview/Overview.js"></script>
+<script src="src/pages/AddCourse/AddCourse.table.js"></script>
+<script src="src/pages/AddCourse/AddCourse.js"></script>
+<script src="src/pages/TargetGrade/TargetGrade.js"></script>
+<script src="src/pages/GPA/GPA.js"></script>
+<!-- starts everything -->
+<script src="src/core/router.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+/* GPA page only */
+.gpa-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.gpa-top .big{font-size:3rem;margin:0}
+.gpa-top .big small{font:400 1.1rem "IBM Plex Sans",sans-serif;color:var(--muted)}

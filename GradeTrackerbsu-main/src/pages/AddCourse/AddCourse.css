@@ -1,0 +1,15 @@
+/* Add Course page only */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.25rem}
+.tab{font:600 1rem "IBM Plex Sans",sans-serif;min-height:44px;padding:.5rem 1.1rem;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--nav);color:var(--nav-ink);border-color:var(--nav)}
+.head{display:flex;justify-content:space-between;gap:1rem;align-items:start;flex-wrap:wrap}
+.pct{font-weight:800;font-size:2.8rem;line-height:1;text-align:right}
+.pct small{display:block;font:400 1rem "IBM Plex Sans",sans-serif;color:var(--muted);margin-top:.3rem}
+.x{background:none;border:0;font-size:1.2rem;color:var(--muted);cursor:pointer;min-width:36px;min-height:36px;border-radius:8px}
+.x:hover{color:var(--bad)}
+.gt td{background:var(--bg);font-weight:600}
+.sub td:first-child{padding-left:1.5rem}
+td input{min-height:36px;width:90px;padding:.2rem .5rem}
+.form{margin-top:1.25rem;border-top:1px solid var(--line);padding-top:1rem}
+.find{margin-top:.75rem}
+.find input[type=search]{width:100%}
